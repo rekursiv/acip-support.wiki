@@ -1,1 +1,1 @@
-test [link](https://github.com/rekursiv/acip-support/blob/master/org.acipview/src/main/java/org/acipview/AppUI.java#L12-13) to source code
+Source code is organized into Java Modules, some of which inherit properties from other Modules.  The easiest way to get started is to understand the details of the "Base Module" - the parent that multiple children inherit properties from.
