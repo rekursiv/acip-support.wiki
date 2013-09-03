@@ -1,1 +1,1 @@
-test [link](acip-support/org.acipview/src/main/java/org/acipview/AppUI.java) to source code
+test [link](https://github.com/rekursiv/acip-support/blob/master/org.acipview/src/main/java/org/acipview/AppUI.java) to source code
