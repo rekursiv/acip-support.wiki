@@ -1,5 +1,4 @@
-
-## Code Outline
+# Code Outline
 
 Source code is organized into Java Modules, some of which inherit properties from other Modules.  The easiest way to get started is to understand the details of the "Base Module" - the parent that multiple children inherit properties from.
 
