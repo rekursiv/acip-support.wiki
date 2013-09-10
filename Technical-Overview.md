@@ -1,12 +1,22 @@
-### Code Outline
+### The Base Module
 
-Source code is organized into Java Modules, some of which inherit properties from other Modules.  The easiest way to get started is to understand the details of the "Base Module" - the parent that multiple children inherit properties from.
+The source code is organized into Java Modules, some of which inherit properties from other Modules.  The easiest way to get started is to understand the details of the "Base Module" - the parent that multiple children inherit properties from.
 
 This "Base Module" represents an "ACIP Center."  This idea of the "Center" is generic in the sense that this center could be performing almost any function imaginable.  Yet every ACIP Center, no matter what it is actually doing, needs to have certain tools available to do that work.  So ACIP Center implements these tools.  For example, it is assumed that every ACIP Center will have multiple people working at this center.  Each of these workers will have their own workstation, and will log into it to do whatever they do.  It is also assumed that workers will produce something, and sometimes collaborate with each other in the process.
 
-With these things in mind, it is easy to see what any ACIP Center needs to operate, no matter what they are actually producing.  First of all, workers need to be able to collaborate over the network.  This requires the synchronization and ordering of multiple tasks, among other things.  To make this work, every worker at a center joins a "cluster" and then messages are passed between/among members of this group to achieve collaborative production of whatever the center is producing.  The framework that is used for this message-passing is called [JGroups.](http://www.jgroups.org/)
+### Third Party Tools
 
-When something is produced by the workers at an ACIP Center, it needs to be stored somewhere.  Also, there needs to be a place to store the "source material" that the workers are working with.  (For example, if workers are inputting scans, they need access to the scans.)  Finally, user information and configuration data needs to be access and updated.  A database management system (DBMS) is used for all of these tasks.  The DBMS used here is called [CouchDB.](http://couchdb.apache.org/)
+To decide what to include in the base module, we just ask what any ACIP needs, no matter what they are actually producing.  First of all, workers need to be able to collaborate over the network.  This requires the synchronization and ordering of multiple tasks, among other things.  To make this work, every worker at a center joins a "cluster" and then messages are passed between/among members of this group to achieve collaborative production of whatever the center is producing.  The framework that is used for this message-passing is called [JGroups.](http://www.jgroups.org/)
 
-There are a few other tools that are used in the base modules, and throughout the source code.  A dependency injection framework called [Guice](https://code.google.com/p/google-guice/) and the message bus from [Guava](https://code.google.com/p/guava-libraries/) are used to tie code components together.
+When something is produced by the workers at an ACIP Center, it needs to be stored somewhere.  Also, there needs to be a place to store the "source material" that the workers are working with.  (For example, if workers are inputting scans, they need access to the scans.)  Finally, user information and configuration data needs to be access and updated.  A database management system (DBMS) is used for all of these tasks.  The DBMS used here is called [CouchDB.](http://couchdb.apache.org/)  To connect with CouchDB from Java code, [Ektorp](http://ektorp.org/) is used.
+
+There are a few other tools that are used in the base module, and throughout the source code.  A dependency injection framework called [Guice](https://code.google.com/p/google-guice/) and the message bus from [Guava](https://code.google.com/p/guava-libraries/) are used to tie code components together.
+
+### Utility Code
+
+Several tools have been developed in-house that can be used in many kinds of Java projects.  Because their scope of usefulness is outside the ACIP project, they have been places in their own Github repository.
+
+### Understanding the Code
+
+### The Heart of the System
 
