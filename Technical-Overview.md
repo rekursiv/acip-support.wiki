@@ -14,7 +14,7 @@ There are a few other tools that are used in the base module, and throughout the
 
 ### Utility Code
 
-Several tools have been developed in-house that can be used in many kinds of Java projects.  Because their scope of usefulness is outside the ACIP project, they have been places in their own Github repository.
+Several tools have been developed in-house that can be used in many kinds of Java projects.  Because their scope of usefulness is broader than just the ACIP project, they have been placed in their own Github repository.
 
 ### Understanding the Code
 
