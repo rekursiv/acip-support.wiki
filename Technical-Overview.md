@@ -8,7 +8,7 @@ In general, each module has its own Java Package, which can contain an entire hi
 
 The Center module is "abstract," meaning it is meant as a base modules for its children to inherit properties from.  However, it can be compiled and run on its own, and one can test login/logout and other functionality.  Once logged in, a "dummy" test screen is shown, where you can't really do anything but log back out.
 
-The two child modules that have been implemented so far are the cataloging module called [org.asianclassics.center.catalog](../tree/master/org.asianclassics.center.catalog) and the input modules called [org.asianclassics.center.input.](../tree/master/org.asianclassics.center.input)
+The two child modules that have been implemented so far are the cataloging module called [org.asianclassics.center.catalog](../tree/master/org.asianclassics.center.catalog) and the input module called [org.asianclassics.center.input.](../tree/master/org.asianclassics.center.input)
 
 ### Third Party Tools
 
@@ -21,6 +21,8 @@ There are a few other tools that are used in the base module, and throughout the
 ### Utility Code
 
 Several tools have been developed in-house that can be used in many kinds of Java projects.  Because their scope of usefulness is broader than just the ACIP project, they have been placed in their own Github repository called [java-util.](https://github.com/rekursiv/java-util)
+
+Note also that some of the core database functionality has been factored out into its own module.  This can be found in the [org.asianclassics.database] (../tree/master/org.asianclassics.database) project.
 
 ### Code Walkthru
 
