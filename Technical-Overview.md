@@ -4,7 +4,7 @@ The source code is organized into modules, some of which inherit properties from
 
 This "base module" represents an "ACIP Center."  The idea of the "Center" is generic in the sense that this center could be performing almost any function imaginable.  Yet every ACIP Center, no matter what it is actually doing, needs to have certain software tools available to do that work.  So ACIP Center implements these tools.  For example, it is assumed that every ACIP Center will have multiple people working at this center.  Each of these workers will have their own workstation, and will log into it to do whatever they do.  It is also assumed that workers will produce something, and sometimes collaborate with each other in the process.
 
-In general, each module has its own Java Package, which can contain an entire hierarchy of child packages underneath it.  Most modules are wrapped inside a single Eclipse project, which has the same name.  For example, source code for the ACIP Center "base module" is located here:  [org.asianclassics.center](../tree/master/org.asianclassics.center)
+In general, each module has its own Java Package, which can contain an entire hierarchy of child packages underneath it.  Most modules are wrapped inside a single Eclipse project, which has the same name.  For example, source code for the ACIP Center "base module" is located in the [org.asianclassics.center](../tree/master/org.asianclassics.center) project.
 
 The Center module is "abstract," meaning it is meant as a base modules for its children to inherit properties from.  However, it can be compiled and run on its own, and one can test login/logout and other functionality.  Once logged in, a "dummy" test screen is shown, where you can't really do anything but log back out.
 
