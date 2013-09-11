@@ -18,11 +18,11 @@ When something is produced by the workers at an ACIP Center, it needs to be stor
 
 There are a few other tools that are used in the base module, and throughout the source code.  A dependency injection framework called [Guice](https://code.google.com/p/google-guice/) and the message bus from [Guava](https://code.google.com/p/guava-libraries/) are used to tie code components together.
 
-### Utility Code
+### Other Dependencies
+
+Some of the core database functionality has been factored out into its own module.  This can be found in the [org.asianclassics.database] (../tree/master/org.asianclassics.database) project.
 
 Several tools have been developed in-house that can be used in many kinds of Java projects.  Because their scope of usefulness is broader than just the ACIP project, they have been placed in their own Github repository called [java-util.](https://github.com/rekursiv/java-util)
-
-Note also that some of the core database functionality has been factored out into its own module.  This can be found in the [org.asianclassics.database] (../tree/master/org.asianclassics.database) project.
 
 ### Code Walkthru
 
@@ -31,4 +31,3 @@ From the perspective of networking, the [LinkManager](../blob/master/org.asiancl
 The first thing that happens when LinkManager comes online is that it connects to a local instance of CouchDB and looks for the "bootstrap" database, which indicates that the other databases needed to run the center are located here as well.  Then, LinkManager tries to join the cluster.  If other workstations are found on the network, and if the current workstation has the bootstrap (and is therefore the "master server") the current workstation broadcasts its IP address to everyone else, so they can all connect to the same master instance of CouchDB.
 
 From the perspective of the user interface, the entry point is the [CenterApp](../blob/master/org.asianclassics.center/src/org/asianclassics/center/CenterApp.java) class.  [CenterPanel](../blob/master/org.asianclassics.center/src/org/asianclassics/center/CenterPanel.java) is the root "panel" or "window" that all other widgets and panels get added to.  Note that CenterPanel gets its main child panel added by the function setTaskView().  This allows children modules to add their own panels that provide the UI needed for their respective functions.
-
