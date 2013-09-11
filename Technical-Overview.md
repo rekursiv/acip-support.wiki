@@ -6,6 +6,10 @@ This "base module" represents an "ACIP Center."  The idea of the "Center" is gen
 
 In general, each module has its own Java Package, which can contain an entire hierarchy of child packages underneath it.  Most modules are wrapped inside a single Eclipse project, which has the same name.  For example, source code for the ACIP Center "base module" is located here:  [org.asianclassics.center](../tree/master/org.asianclassics.center)
 
+The Center module is "abstract," meaning it is meant as a base modules for its children to inherit properties from.  However, it can be compiled and run on its own, and one can test login/logout and other functionality.  Once logged in, a "dummy" test screen is shown, where you can't really do anything but log back out.
+
+The two child modules that have been implemented so far are the cataloging module called [org.asianclassics.center.catalog](../tree/master/org.asianclassics.center.catalog) and the input modules called [org.asianclassics.center.input.](../tree/master/org.asianclassics.center.input)
+
 ### Third Party Tools
 
 To decide what to include in the base module, we just ask what any ACIP needs, no matter what they are actually producing.  First of all, workers need to be able to collaborate over the network.  This requires the synchronization and ordering of multiple tasks, among other things.  To make this work, every worker at a center joins a "cluster" and then messages are passed between/among members of this group to achieve collaborative production of whatever the center is producing.  The framework that is used for this message-passing is called [JGroups.](http://www.jgroups.org/)
