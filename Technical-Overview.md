@@ -2,7 +2,9 @@
 
 The source code is organized into Java Modules, some of which inherit properties from other Modules.  The easiest way to get started is to understand the details of the "Base Module" - the parent that multiple children inherit properties from.
 
-This "Base Module" represents an "ACIP Center."  This idea of the "Center" is generic in the sense that this center could be performing almost any function imaginable.  Yet every ACIP Center, no matter what it is actually doing, needs to have certain tools available to do that work.  So ACIP Center implements these tools.  For example, it is assumed that every ACIP Center will have multiple people working at this center.  Each of these workers will have their own workstation, and will log into it to do whatever they do.  It is also assumed that workers will produce something, and sometimes collaborate with each other in the process.
+This "Base Module" represents an "ACIP Center."  The idea of the "Center" is generic in the sense that this center could be performing almost any function imaginable.  Yet every ACIP Center, no matter what it is actually doing, needs to have certain tools available to do that work.  So ACIP Center implements these tools.  For example, it is assumed that every ACIP Center will have multiple people working at this center.  Each of these workers will have their own workstation, and will log into it to do whatever they do.  It is also assumed that workers will produce something, and sometimes collaborate with each other in the process.
+
+Source code for this base module is located here:  [org.asianclassics.center](../tree/master/org.asianclassics.center)
 
 ### Third Party Tools
 
@@ -19,4 +21,3 @@ Several tools have been developed in-house that can be used in many kinds of Jav
 ### Understanding the Code
 
 ### The Heart of the System
-
