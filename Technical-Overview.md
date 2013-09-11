@@ -6,7 +6,7 @@ This "base module" represents an "ACIP Center."  The idea of the "Center" is gen
 
 In general, each module has its own Java Package, which can contain an entire hierarchy of child packages underneath it.  Most modules are wrapped inside a single Eclipse project, which has the same name.  For example, source code for the ACIP Center "base module" is located in the [org.asianclassics.center](../tree/master/org.asianclassics.center) project.
 
-The Center module is "abstract," meaning it is meant as a base modules for its children to inherit properties from.  However, it can be compiled and run on its own, and one can test login/logout and other functionality.  Once logged in, a "dummy" test screen is shown, where you can't really do anything but log back out.
+The Center module is "abstract," meaning it is meant as a base module for its children to inherit properties from.  However, it can be compiled and run on its own, and one can test login/logout and other functionality.  Once logged in, a "dummy" test screen is shown, where you can't really do anything but log back out.
 
 The two child modules that have been implemented so far are the cataloging module called [org.asianclassics.center.catalog](../tree/master/org.asianclassics.center.catalog) and the input module called [org.asianclassics.center.input.](../tree/master/org.asianclassics.center.input)
 
