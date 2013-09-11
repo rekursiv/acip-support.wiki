@@ -20,3 +20,5 @@ Several tools have been developed in-house that can be used in many kinds of Jav
 
 ### Code Walkthru
 
+From the perspective of networking, the LinkManager class is the heart of the system.  LinkManager handles the link between the current workstation and the workstation that holds the master database.  (Note that when the current workstation holds the master database, it connects to itself.)  In addition, LinkManager uses JGroups to tie all the workstations together into a cluster.  If activities among all the workstations in the cluster need to be synchronized, then the entire cluster can be "locked" to prevent deadlock and contention.
+
