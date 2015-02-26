@@ -16,11 +16,9 @@ To decide what to include in the base module, we just ask what any ACIP center n
 
 When something is produced by the workers at an ACIP Center, it needs to be stored somewhere.  Also, there needs to be a place to store the "source material" that the workers are working with.  (For example, if workers are inputting scans, they need access to the scans.)  Finally, user information and configuration data needs to be access and updated.  A database management system (DBMS) is used for all of these tasks.  The DBMS used here is called [CouchDB.](http://couchdb.apache.org/)  To connect with CouchDB from Java code, [Ektorp](http://ektorp.org/) is used.
 
-There are a few other tools that are used in the base module, and throughout the source code.  A dependency injection framework called [Guice](https://code.google.com/p/google-guice/) and the message bus from [Guava](https://code.google.com/p/guava-libraries/) are used to tie code components together.
+There are a few other tools that are used in the base module, and throughout the source code.  A dependency injection framework called [Guice](https://github.com/google/guice) and the message bus from [Guava](https://github.com/google/guava) are used to tie code components together.
 
 ### Other Dependencies
-
-Some of the core database functionality has been factored out into its own module.  This can be found in the [org.asianclassics.database] (../tree/master/org.asianclassics.database) project.
 
 Several tools have been developed in-house that can be used in many kinds of Java projects.  Because their scope of usefulness is broader than just the ACIP project, they have been placed in their own Github repository called [java-util.](https://github.com/rekursiv/java-util)
 
