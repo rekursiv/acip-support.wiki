@@ -8,4 +8,5 @@ The scan viewer simply displays the scan.  The input operator's job is to type w
 
 ### Editor
 
- 
+The editor pane is where all the typing and correction happens.  When typing, a Tibetan spell checker will red-squiggle-underline misspelled syllables.  When correcting, the spell checker is still active, and in addition colored highlighting shows where discrepancies lie between what the current user typed and his or her partner typed.  
+
