@@ -1,6 +1,6 @@
 ### Description
 
-The "Input Center Module" is the software that the ACIP input operators will use to type in scans of texts.  This module inherits all the functionality (ie. login screen) of the "Core Center Module" as described [here.](Technical-Overview.md)  In addition, the input module provides a view of the scan that the input operator is inputting or correcting, and an editor where the operator does his or her work.  These two GUI elements, the scan viewer and the editor, are divided by a movable "split window" that can be adjusted by the user.
+The "Input Center Module" is the software that the ACIP input operators will use to type in scans of texts.  This module inherits all the functionality (ie. login screen) of the "Core Center Module" as described [here.](Technical-Overview)  In addition, the input module provides a view of the scan that the input operator is inputting or correcting, and an editor where the operator does his or her work.  These two GUI elements, the scan viewer and the editor, are divided by a movable "split window" that can be adjusted by the user.
 
 ### Scan Viewer
 
