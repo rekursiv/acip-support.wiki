@@ -22,7 +22,7 @@ If an input center has a very unreliable connection, and there is routinely data
 
 ### Dispatch
 
-Data is exchanged between each input center (IC) and HQ.  Scans of pecha and instructions about what to do with them are uploaded from HQ to each IC.  Pages that have been typed in and corrected are downloaded from each IC to HQ.  The software that handles this task will run on the HQ server.  Here is the source code:
+Data is exchanged between each input center (IC) and HQ.  Scans of pecha and instructions about what to do with them are uploaded from HQ to each IC.  Pages that have been typed in and corrected are downloaded from each IC to HQ.  The software that handles this task will run on the HQ server.  Here is the source code:  [org.asianclassics.center.input.dispatch](../tree/master/org.asianclassics.center.input.dispatch)
 
 
 
