@@ -20,12 +20,5 @@ If an input center has a very unreliable connection, and there is routinely data
 
 [Meraki](https://meraki.cisco.com/) equipment set up at HQ and each input center uses [VPN](http://en.wikipedia.org/wiki/Virtual_private_network) to create a secure network where input centers can communicate to each other and to HQ as if they were on their own private LAN.  (Note that SSH tunnels could also be used if the Meraki licensing becomes too expensive.  It would just take a lot more work to set up.)
 
-### Dispatch
-
-Data is exchanged between each input center (IC) and HQ.  Scans of pecha and instructions about what to do with them are uploaded from HQ to each IC.  Pages that have been typed in and corrected are downloaded from each IC to HQ.  The software that handles this task will run on the HQ server.  Here is the source code:  [org.asianclassics.center.input.dispatch](../tree/master/org.asianclassics.center.input.dispatch)
-
-
-
-
 
 
