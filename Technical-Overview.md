@@ -2,7 +2,7 @@
 
 The source code is organized into modules, some of which inherit properties from other modules.  The easiest way to get started is to understand the details of the "base module" - the parent that multiple children inherit properties from.
 
-This "base module" represents an "ACIP Center."  The idea of the "Center" is generic in the sense that this center could be performing almost any function imaginable.  Yet every ACIP Center, no matter what it is actually doing, needs to have certain software tools available to do that work.  So ACIP Center implements these tools.  For example, it is assumed that every ACIP Center will have multiple people working at this center.  Each of these workers will have their own workstation, and will log into it to do whatever they do.  It is also assumed that workers will produce something, and sometimes collaborate with each other in the process.
+This "base module" represents an "ACIP Center."  The idea of the "Center" is generic in the sense that this center could be performing almost any function imaginable.  Yet every ACIP Center, no matter what it is actually doing, needs to have certain software tools available to do that work.  So ACIP Center implements these tools.  For example, it is assumed that every ACIP Center will have multiple people working at this center.  Each of these workers will have their own workstation, and will log into it to do whatever they do.  It is also assumed that workers will produce something, and collaborate with each other in the process.
 
 In general, each module has its own Java Package, which can contain an entire hierarchy of child packages underneath it.  Most modules are wrapped inside a single Eclipse project, which has the same name.  For example, source code for the ACIP Center "base module" is located in the [org.asianclassics.center](../tree/master/org.asianclassics.center) project.
 
@@ -12,7 +12,7 @@ The two child modules that have been implemented so far are the cataloging modul
 
 ### Third Party Tools
 
-To decide what to include in the base module, we just ask what any ACIP center needs, no matter what that center is actually producing.  First of all, workers need to be able to collaborate over the network.  This requires the synchronization and ordering of multiple tasks, among other things.  To make this work, every worker at a center joins a "cluster" and then messages are passed between/among members of this group to achieve collaborative production of whatever the center is producing.  The framework that is used for this message-passing is called [JGroups.](http://www.jgroups.org/)
+Every workstation at a center joins a "cluster" and then messages are passed between/among members of this group to find the "local master databse" for that center.  (See [Network Topology](Network-Topology) for details.)  The framework that is used for this message-passing is called [JGroups.](http://www.jgroups.org/)
 
 When something is produced by the workers at an ACIP Center, it needs to be stored somewhere.  Also, there needs to be a place to store the "source material" that the workers are working with.  (For example, if workers are inputting scans, they need access to the scans.)  Finally, user information and configuration data needs to be accessed and updated.  A database management system (DBMS) is used for all of these tasks.  The DBMS used here is called [CouchDB.](http://couchdb.apache.org/)  To connect with CouchDB from Java code, [Ektorp](http://ektorp.org/) is used.
 
