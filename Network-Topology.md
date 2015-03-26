@@ -8,6 +8,16 @@ The server in the United States, called the Headquarters Server (HQ for short) h
 
 ### Input Center
 
-The input center, usually located overseas, has a workstation computer set up for each worker (plus a few spares.)  On the connection level, these workstations can be thought of as "peers" that all connect to one another via the LAN.  On the data level, one workstation holds what is considered the "master copy" of the database for all users.  This dual-layered system allows 
+The input center, usually located overseas, has a workstation computer set up for each worker (plus a few spares.)  On the connection level, these workstations can be thought of as "peers" that all connect to one another via the LAN.  On the data level, one workstation holds what is considered the "local copy" of the database for all users at that center, and continuously tries to synchronize that data with the "master copy" at HQ.
+
+### Redundancy
+
+Each workstation at an input center is set up in the same basic way as all the other workstations.  Each workstation has CouchDB and the custom input software installed.  There is a difference in what is stored in the database on each workstation.  One workstation has all the data for everyone else.  Because the workflow is rather complicated and what happens next for one user can entirely depend on what another user has done, the data must be consolidated in a central location.  If the workstation acting as the "server" goes down, data that has not been uploaded to HQ may be lost.  But now any other workstation can easily become the new "server."  All that needs to be done is to copy the data from HQ onto any workstation, set up the "bootstrap database," and the entire center is up and running again.  This can all be done remotely and fully automated from the US, assuming the LAN is connected to the Internet.
+
+If an input center has a very unreliable connection, and there is routinely data being stored on a single workstation that could be lost due to hardware failure, it is possible set up CouchDB to continuously back up its data to another workstation on the LAN.  In fact, there is no reason that every other workstation could not hold a backup of the server.  Because the lag in data backup is very short over the LAN, the data lost in nearly any malfunction would be minimal.
+
+
+
+
 
 
