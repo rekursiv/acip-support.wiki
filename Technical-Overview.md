@@ -20,7 +20,7 @@ When something is produced by the workers at an ACIP Center, it needs to be stor
 
 The pecha input software has spell checking and discrepancy highlighting features, and this is made possible by integrating [RSyntaxTextArea](http://fifesoft.com/rsyntaxtextarea/) into the input module.
 
-There are a few other tools that are used in the base module, and throughout the source code.  A dependency injection framework called [Guice](https://github.com/google/guice) and the message bus from [Guava](https://github.com/google/guava) are used to tie code components together.
+There are a few other tools that are used in the base module, and throughout the source code.  A dependency injection framework called [Guice](https://github.com/google/guice) and the message bus from [Guava](https://github.com/google/guava) are used to tie code components together.  Using [Joda Time](http://www.joda.org/joda-time/) saved some coding time.
 
 ### Other Dependencies
 
