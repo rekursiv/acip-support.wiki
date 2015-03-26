@@ -16,6 +16,8 @@ To decide what to include in the base module, we just ask what any ACIP center n
 
 When something is produced by the workers at an ACIP Center, it needs to be stored somewhere.  Also, there needs to be a place to store the "source material" that the workers are working with.  (For example, if workers are inputting scans, they need access to the scans.)  Finally, user information and configuration data needs to be accessed and updated.  A database management system (DBMS) is used for all of these tasks.  The DBMS used here is called [CouchDB.](http://couchdb.apache.org/)  To connect with CouchDB from Java code, [Ektorp](http://ektorp.org/) is used.
 
+[Jackson](https://github.com/FasterXML/jackson) is used to work with JSON data (and is also core to Ektorp.)
+
 The pecha input software has spell checking and discrepancy highlighting features, and this is made possible by integrating [RSyntaxTextArea](http://fifesoft.com/rsyntaxtextarea/) into the input module.
 
 There are a few other tools that are used in the base module, and throughout the source code.  A dependency injection framework called [Guice](https://github.com/google/guice) and the message bus from [Guava](https://github.com/google/guava) are used to tie code components together.
