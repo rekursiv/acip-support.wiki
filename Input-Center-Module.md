@@ -18,3 +18,4 @@ The editor pane is where all the typing and correction happens.  When typing, a 
 
 ![Correction Example](images/icm-diff.png)
 
+Source code for the editor, spell checker, and diff highlighter are contained in this Java package:  [org.asianclassics.text.edit](../tree/master/org.asianclassics.text.edit)
