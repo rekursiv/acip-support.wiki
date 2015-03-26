@@ -16,7 +16,9 @@ Each workstation at an input center is set up in the same basic way as all the o
 
 If an input center has a very unreliable connection, and there is routinely data being stored on a single workstation that could be lost due to hardware failure, it is possible set up CouchDB to continuously back up its data to another workstation on the LAN.  In fact, there is no reason that every other workstation could not hold a backup of the server.  Because the lag in data backup is very short over the LAN, the data lost in nearly any malfunction would be minimal.
 
+### Security
 
+[Meraki](https://meraki.cisco.com/) equipment set up at HQ and each input center uses [VPN](http://en.wikipedia.org/wiki/Virtual_private_network) to create a secure network where input centers can communicate to each other and to HQ as if they were on their own private LAN.
 
 
 
