@@ -2,9 +2,9 @@ This Wiki explains what this software does and how it works.
 
 [Technical Overview](wiki/Technical-Overview) is a good place to start.
 
-[Database Setup](wiki/Database-Setup) describes the basics in preparing CouchDB for use with the software.
-
 [Network Topology](wiki/Network-Topology) talks about the networking details.
+
+[Database Setup](wiki/Database-Setup) describes the basics in preparing CouchDB for use with the software.
 
 [Input Center Module](wiki/Input-Center-Module) describes the application that ACIP input operators will use to type in Tibetan books.
 
