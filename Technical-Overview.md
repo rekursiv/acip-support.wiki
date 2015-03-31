@@ -14,7 +14,8 @@ The two child modules that have been implemented so far are the cataloging modul
 
 When something is produced by the workers at an ACIP Center, it needs to be stored somewhere.  Also, there needs to be a place to store the "source material" that the workers are working with.  (For example, if workers are inputting scans, they need access to the scans.)  Finally, user information and configuration data needs to be accessed and updated.  A database management system (DBMS) is used for all of these tasks.  The DBMS used here is called [CouchDB.](http://couchdb.apache.org/)  To connect with CouchDB from Java code, [Ektorp](http://ektorp.org/) is used.
 
-Every workstation at a center joins a "cluster" and then messages are passed between/among members of this group to find the "local master databse" for that center.  (See [Network Topology](Network-Topology) for details.)  The framework that is used for this message-passing is called [JGroups.](http://www.jgroups.org/)
+Every workstation at a center joins a "cluster" and then messages are passed among members of this group to find the "local master database" for that center.  (See [Network Topology](Network-Topology) for details.)  The framework that is used for this message-passing is called [JGroups.](http://www.jgroups.org/)
+
 [Jackson](https://github.com/FasterXML/jackson) is used to work with JSON data (and is also core to Ektorp.)
 
 The pecha input software has spell checking and discrepancy highlighting features, and this is made possible by integrating [RSyntaxTextArea](http://fifesoft.com/rsyntaxtextarea/) into the input module.
